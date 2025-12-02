@@ -1,0 +1,7 @@
+{
+  "name": "ADK Plant Health Agent",
+  "description": "AI-powered agricultural diagnostic tool for identifying plant diseases and recommending treatments using computer vision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
